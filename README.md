@@ -1,6 +1,6 @@
 # Brightness Mapule Masilela — Developer Portfolio
 
-A handcrafted, editorial portfolio for **Brightness Mapule Masilela**, a Software Developer and Software Developer Intern, and a Computer Science student at Tshwane University of Technology. The site pairs warm editorial typography with a bespoke interactive Three.js sculpture, case-study project write-ups and a full credentials archive.
+A handcrafted, editorial portfolio for **Brightness Mapule Masilela**, a Software Developer Intern with a background in Computer Science from Tshwane University of Technology. The site pairs warm editorial typography with a bespoke interactive Three.js sculpture, case-study project write-ups and a full credentials archive.
 
 The delivered `index.html` is **completely self-contained**: styles, self-hosted fonts, JavaScript, Three.js, images, the CV and all certificate PDFs are embedded inside it. Open it directly from disk, preview it on its own, or upload that single file to any static host — it works.
 
@@ -168,10 +168,10 @@ Every piece of personal, experience and education information comes from the sup
 
 | Item | Source |
 | --- | --- |
-| Hero & intro | Supplied copy: Software Developer \| Software Developer Intern |
-| About text | Supplied copy (three paragraphs), split across the editorial layout |
+| Hero & intro | Supplied copy: Software Developer Intern |
+| About text | Supplied copy (lead plus two supporting paragraphs), split across the editorial layout |
 | Experience | Software Developer Intern, August 2026 — Present, with the six supplied responsibilities |
-| Education | Tshwane University of Technology · Computer Science · Currently studying |
+| Education | Tshwane University of Technology · Computer Science · Completing remaining WIL requirement |
 | Career availability | Open to employment opportunities as a Junior Software Developer, Software Developer or Web Developer (supplied copy) |
 | Location | Johannesburg, Gauteng (from the supplied CV) |
 | Projects & links | Supplied projects, GitHub and live URLs |
